@@ -7,12 +7,12 @@
 **Видео без рекламы, аналитики и входа в аккаунт.**
 Android, Kotlin, Jetpack Compose, Material Design 3.
 
-[![Версия](https://img.shields.io/badge/версия-1.0-6750A4?style=for-the-badge)](https://github.com/darkmasksss/MaterialTube/releases/latest)
-[![Android](https://img.shields.io/badge/Android-6.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#требования)
-[![Лицензия](https://img.shields.io/badge/лицензия-GPLv3-blue?style=for-the-badge)](LICENSE)
-[![Kotlin](https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](#технологии)
+<a href="https://github.com/darkmasksss/MaterialTube/releases/latest"><img src="https://img.shields.io/badge/Скачать_APK-6750A4?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK"></a>
 
-### [⬇ Скачать последний релиз](https://github.com/darkmasksss/MaterialTube/releases/latest)
+<a href="https://github.com/darkmasksss/MaterialTube/releases/latest"><img src="https://img.shields.io/github/v/release/darkmasksss/MaterialTube?style=flat-square&label=версия&color=6750A4" alt="Версия"></a>
+<a href="https://github.com/darkmasksss/MaterialTube/releases"><img src="https://img.shields.io/github/downloads/darkmasksss/MaterialTube/total?style=flat-square&label=скачиваний&color=6750A4" alt="Скачиваний"></a>
+<img src="https://img.shields.io/badge/Android-6.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 6.0+">
+<a href="LICENSE"><img src="https://img.shields.io/badge/лицензия-GNU_GPL_3.0-blue?style=flat-square" alt="GNU GPL 3.0"></a>
 
 </div>
 
@@ -50,17 +50,9 @@ Android, Kotlin, Jetpack Compose, Material Design 3.
 2. Скачайте APK из последнего релиза.
 3. Разрешите установку из неизвестных источников и установите файл.
 
-## Сборка из исходников
-
-1. Откройте проект в Android Studio.
-2. Дождитесь синхронизации Gradle.
-3. Выберите конфигурацию `app` и нажмите **Run**.
-
-Из командной строки: `gradle assembleDebug`.
-
 ## Технологии
 
-- [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) (GPLv3)
+- [NewPipeExtractor](https://github.com/TeamNewPipe/NewPipeExtractor) (GNU GPL 3.0)
 - Jetpack Compose и Material 3
 - Media3 ExoPlayer
 - OkHttp
@@ -74,7 +66,7 @@ Android, Kotlin, Jetpack Compose, Material Design 3.
 
 ## Лицензия
 
-GNU GPL v3.0 или более поздняя. Подробности в файле [LICENSE](LICENSE).
+GNU GPL 3.0. Подробности в файле [LICENSE](LICENSE).
 
 ## Отказ от ответственности
 
